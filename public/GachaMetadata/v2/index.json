@@ -1,1 +1,16 @@
-{"Latest": "11ef6b4b89e3979d13ec6f2eea4859108eea1427"}
+{
+  "Latest": "78dfb0877140af509b4a08c128d761c64082dd9d",
+  "Files": [
+    {
+      "Filename": "78dfb0877140af509b4a08c128d761c64082dd9d.json",
+      "Encoding": "Identity",
+      "Size": 468313
+    },
+    {
+      "Filename": "78dfb0877140af509b4a08c128d761c64082dd9d.json.gz",
+      "Encoding": "Gzip",
+      "Size": 93195,
+      "Sha1": "ca2df67f28f03ab4742d411c2b7b580aa36d0cd7"
+    }
+  ]
+}

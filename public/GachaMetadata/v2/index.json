@@ -1,16 +1,16 @@
 {
-  "Latest": "6f216c0818b62379485c0441bcb9db2dd2f45b6e",
+  "Latest": "f19a58317b02c78ebc719d80293298ee20632fa2",
   "Files": [
     {
-      "Filename": "6f216c0818b62379485c0441bcb9db2dd2f45b6e.json",
+      "Filename": "f19a58317b02c78ebc719d80293298ee20632fa2.json",
       "Encoding": "Identity",
-      "Size": 470212
+      "Size": 480815
     },
     {
-      "Filename": "6f216c0818b62379485c0441bcb9db2dd2f45b6e.json.gz",
+      "Filename": "f19a58317b02c78ebc719d80293298ee20632fa2.json.gz",
       "Encoding": "Gzip",
-      "Size": 93652,
-      "Sha1": "360518009107e7baa831ced06eca4f71be2b8f03"
+      "Size": 96571,
+      "Sha1": "ac1b05f4974f9841830e94c1505f289b25b2de95"
     }
   ]
 }
